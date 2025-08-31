@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анализ конкурентов</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #F8F6F0;
+      color: #2C2825;
+      padding: 20px;
+      margin: 0;
+    }
+
+    h1 {
+      color: #1A1815;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    .table-container {
+      overflow-x: auto;
+      background: #FAF7EF;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th {
+      background-color: #D4AF37;
+      color: #1A1815;
+      padding: 15px;
+      text-align: left;
+      font-weight: 600;
+      border: 1px solid #C5BFB0;
+    }
+
+    td {
+      padding: 12px 15px;
+      border: 1px solid #A69B8E;
+      vertical-align: top;
+      background: #FAF7EF;
+    }
+
+    tr:hover td {
+      background-color: #F5F2E8;
+    }
+
+    .criteria {
+      background-color: #E6D07A;
+      font-weight: 600;
+      color: #1A1815;
+      width: 200px;
+    }
+
+    .brand-name {
+      font-weight: bold;
+      color: #BFA76B;
+      margin-bottom: 5px;
+    }
+
+    ul {
+      margin: 5px 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 3px 0;
+      color: #8B7D6B;
+    }
+
+    .stats {
+      background: #F5F2E8;
+      padding: 8px;
+      border-radius: 6px;
+      margin: 5px 0;
+      border-left: 3px solid #D4AF37;
+    }
+
+    @media (max-width: 768px) {
+      table {
+        font-size: 14px;
+      }
+
+      th,
+      td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>📊 Анализ конкурентов в Instagram (Часть 2)</h1>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th class="criteria">Критерий анализа</th>
+          <th>@legche_massage</th>
+          <th>@promyato</th>
+          <th>@point_massage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="criteria">5. Что продают (УТП, продукт и сервис)</td>
+          <td>
+            <div class="brand-name">Центр настоящего массажа LEGCHE</div>
+            <ul>
+              <li>«Настоящий» массаж как УТП</li>
+              <li>2 локации в СПб (Фонтанка и др.)</li>
+              <li>Фокус на детали и заботу</li>
+              <li>«Будьте с нами. Будет LEGCHE»</li>
+              <li>Позиционирование как центр, а не студия</li>
+            </ul>
+          </td>
+          <td>
+            <div class="brand-name">PROMYATO — массаж для двоих</div>
+            <ul>
+              <li>Уникальная специализация — парный массаж</li>
+              <li>Первый визит — 2500₽</li>
+              <li>«Результат с первого прикосновения»</li>
+              <li>Опытные массажисты</li>
+              <li>Локация на м. Звенигородская</li>
+            </ul>
+          </td>
+          <td>
+            <div class="brand-name">ТОЧКА МАССАЖА — массаж тела и лица</div>
+            <ul>
+              <li>Первый сеанс — 3200₽</li>
+              <li>3 локации в СПб</li>
+              <li>Студия заботы и любви к телу</li>
+              <li>Широкий спектр услуг</li>
+              <li>Фокус на профессиональной подготовке</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">6. Какие есть ЛИД-магниты</td>
+          <td>
+            <ul>
+              <li>Телеграм-канал для подписчиков</li>
+              <li>Отзывы клиентов (15 highlights)</li>
+              <li>Информация о мастерах</li>
+              <li>Эстетичный контент</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Акция «Абонемент на 5 сеансов»</li>
+              <li>Подарочные сертификаты</li>
+              <li>«Отправь это видео подруге» — вирусная механика</li>
+              <li>Рассказ о команде</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Обучающий контент о пользе массажа</li>
+              <li>Подготовка к сеансу — инструкции</li>
+              <li>Сертификаты мастеров</li>
+              <li>Чайная церемония как бонус</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">7. Как упакована продажа продукта</td>
+          <td>
+            <ul>
+              <li>Эстетика и атмосфера на первом месте</li>
+              <li>Градиентная рамка профиля</li>
+              <li>Свечи, вино, детали интерьера</li>
+              <li>Создание образа премиального центра</li>
+              <li>Ссылка leg-che.ru</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Акцент на парности и романтике</li>
+              <li>Прямые призывы к действию в reels</li>
+              <li>Яркие акционные посты</li>
+              <li>Ссылка dikidi.net для записи</li>
+              <li>«Месяц в Питере — где расслабиться»</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Показ команды и процесса</li>
+              <li>Прозрачность цен в профиле</li>
+              <li>Email для связи</li>
+              <li>Чёткая структура хайлайтов</li>
+              <li>Профессиональная подача</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">8. Формат продукта</td>
+          <td>
+            <ul>
+              <li>Индивидуальные сеансы массажа</li>
+              <li>Различные техники</li>
+              <li>Работа в двух локациях</li>
+              <li>Премиальное обслуживание</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Массаж для пар</li>
+              <li>Массаж лица</li>
+              <li>Абонементы на 5 сеансов</li>
+              <li>Подарочные сертификаты</li>
+              <li>Индивидуальные программы</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Массаж тела</li>
+              <li>Массаж лица</li>
+              <li>Комплексные программы</li>
+              <li>Разовые и курсовые услуги</li>
+              <li>3 точки в городе</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">9. Основные хайлайты (5-10 шт)</td>
+          <td>
+            <ul>
+              <li>ОТЗЫВЫ 15 (основной акцент)</li>
+              <li>МАСТЕРА</li>
+              <li>МАСТЕРА (дублирование)</li>
+              <li>ПЕТРОГРАДКА</li>
+              <li>ФОНТАНКА</li>
+              <li>Tг-канал</li>
+              <li>ОТЗЫВЫ 14</li>
+              <li>О НАС</li>
+              <li>ЦЕНЫ</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Команда</li>
+              <li>Вы#2</li>
+              <li>Услуги</li>
+              <li>Прайс</li>
+              <li>Массаж лица</li>
+              <li>Подарочный (сертификаты)</li>
+              <li>Отзывы</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>гости</li>
+              <li>Команда</li>
+              <li>Отзывы</li>
+              <li>услуги</li>
+              <li>Подготовка</li>
+              <li>польза/совет</li>
+              <li>сертификаты</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">10. Впечатления от оформления</td>
+          <td>
+            <div class="stats">
+              <strong>Плюсы:</strong>
+              <ul>
+                <li>Очень эстетичная подача</li>
+                <li>Фиолетовые тона создают премиальность</li>
+                <li>Градиентная рамка выделяет</li>
+                <li>2,114 подписчиков</li>
+              </ul>
+              <strong>Особенности:</strong>
+              <ul>
+                <li>Фокус на атмосфере и деталях</li>
+                <li>Много reels контента</li>
+              </ul>
+            </div>
+          </td>
+          <td>
+            <div class="stats">
+              <strong>Плюсы:</strong>
+              <ul>
+                <li>Уникальное позиционирование (пары)</li>
+                <li>Активные призывы к действию</li>
+                <li>Яркие акции</li>
+                <li>4,921 подписчик</li>
+              </ul>
+              <strong>Особенности:</strong>
+              <ul>
+                <li>Романтический уклон</li>
+                <li>Сезонные предложения</li>
+              </ul>
+            </div>
+          </td>
+          <td>
+            <div class="stats">
+              <strong>Плюсы:</strong>
+              <ul>
+                <li>Минималистичный стиль</li>
+                <li>Прозрачность информации</li>
+                <li>Фокус на команде</li>
+                <li>908 подписчиков (меньше всех)</li>
+              </ul>
+              <strong>Особенности:</strong>
+              <ul>
+                <li>Профессиональный подход</li>
+                <li>3 локации — широкий охват</li>
+              </ul>
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">11. Плюсы упаковки блога</td>
+          <td>
+            <ul>
+              <li>Премиальная визуальная подача</li>
+              <li>Единый стиль и цветовая гамма</li>
+              <li>Много отзывов (2 раздела)</li>
+              <li>Атмосферный контент</li>
+              <li>2 адреса — удобство выбора</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Уникальная ниша (парный массаж)</li>
+              <li>Самая большая аудитория (4,9К)</li>
+              <li>Вирусные механики</li>
+              <li>Чёткие CTA в постах</li>
+              <li>Сезонные акции</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>3 локации по городу</li>
+              <li>Показывают всю команду</li>
+              <li>Прозрачные цены</li>
+              <li>Образовательный контент</li>
+              <li>Чайная церемония как фишка</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">12. Минусы упаковки</td>
+          <td>
+            <ul>
+              <li>Дублирование хайлайтов</li>
+              <li>Мало конкретики о услугах</li>
+              <li>Слишком много фокуса на эстетике</li>
+              <li>Не все цены прозрачны</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Узкая специализация ограничивает аудиторию</li>
+              <li>Только одна локация</li>
+              <li>Мало образовательного контента</li>
+              <li>Сложно найти информацию о мастерах</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Самая маленькая аудитория (908)</li>
+              <li>Слишком простое оформление</li>
+              <li>Мало эмоциональной составляющей</li>
+              <li>Недостаточно активности в ленте</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">13. Рубрики контента</td>
+          <td>
+            <ul>
+              <li>Атмосфера студии</li>
+              <li>Детали интерьера</li>
+              <li>Процесс массажа</li>
+              <li>Отзывы клиентов</li>
+              <li>Презентация мастеров</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Акции и предложения</li>
+              <li>Парные программы</li>
+              <li>Команда и процесс</li>
+              <li>Вирусный контент</li>
+              <li>Сезонные посты</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Знакомство с командой</li>
+              <li>Польза массажа</li>
+              <li>Подготовка к сеансу</li>
+              <li>Чайные церемонии</li>
+              <li>Интерьеры студий</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">14. Идеи для внедрения</td>
+          <td colspan="3">
+            <div style="background: #E6D07A; padding: 15px; border-radius: 8px; color: #1A1815;">
+              <strong>🎯 Лучшие практики для внедрения:</strong>
+              <ul style="color: #1A1815;">
+                <li><strong>От @legche_massage:</strong> Премиальная визуальная подача, градиентная рамка профиля, фокус
+                  на деталях и атмосфере</li>
+                <li><strong>От @promyato:</strong> Уникальная специализация (парный массаж), вирусные механики в reels,
+                  сезонные акции</li>
+                <li><strong>От @point_massage:</strong> Несколько локаций для удобства, прозрачность цен, чайные
+                  церемонии как дополнительная ценность</li>
+                <li><strong>Общие идеи:</strong> Показывать команду мастеров, использовать отзывы как основной
+                  инструмент доверия, создавать образовательный контент</li>
+              </ul>
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="criteria">15. Отзывы клиентов</td>
+          <td>
+            <ul>
+              <li>Акцент на атмосферу</li>
+              <li>Хвалят профессионализм</li>
+              <li>Отмечают удобство локаций</li>
+              <li>Ценят детали и заботу</li>
+              <li>15+ хайлайтов с отзывами — сильный фокус</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Восторг от парного формата</li>
+              <li>Романтическая атмосфера</li>
+              <li>Хороший подарок для пары</li>
+              <li>Результат с первого раза</li>
+              <li>Рекомендуют друзьям</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Профессионализм команды</li>
+              <li>Удобство 3-х локаций</li>
+              <li>Приятный бонус — чай</li>
+              <li>Чистота и уют</li>
+              <li>Индивидуальный подход</li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div
+    style="margin-top: 30px; padding: 20px; background: #FAF7EF; border-radius: 12px; border-left: 4px solid #D4AF37;">
+    <h2 style="color: #1A1815; margin-bottom: 15px;">📈 Статистика аккаунтов:</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+      <div class="stats">
+        <strong>@legche_massage:</strong><br>
+        476 постов | 2,114 подписчиков | 0 подписок<br>
+        <em>Премиальное позиционирование</em>
+      </div>
+      <div class="stats">
+        <strong>@promyato:</strong><br>
+        342 поста | 4,921 подписчик | 2 подписки<br>
+        <em>Лидер по аудитории, уникальная ниша</em>
+      </div>
+      <div class="stats">
+        <strong>@point_massage:</strong><br>
+        289 постов | 908 подписчиков | 0 подписок<br>
+        <em>Фокус на масштабировании</em>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: 20px; padding: 20px; background: #F5F2E8; border-radius: 12px;">
+    <h3 style="color: #1A1815;">🔍 Ключевые выводы:</h3>
+    <p style="color: #2C2825; line-height: 1.6;">
+      <strong>@promyato</strong> — явный лидер по количеству подписчиков благодаря уникальной специализации на парном
+      массаже. Это создаёт чёткую дифференциацию на рынке.<br><br>
+      <strong>@legche_massage</strong> — делает ставку на премиальность и атмосферу, создавая образ элитного центра
+      через визуальную подачу.<br><br>
+      <strong>@point_massage</strong> — выбрал путь масштабирования через 3 локации, но пока отстаёт по аудитории.
+    </p>
+  </div>
+</body>
+
+</html>

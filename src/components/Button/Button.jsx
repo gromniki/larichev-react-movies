@@ -1,8 +1,7 @@
 import './Button.css';
 import { useState } from 'react';
 
-function Button({ btnName, onClick }) {
-  // let text = 'Сохранить';
+function Button({ btnName, onClick, className }) {
   const [text, setText] = useState('Сохранить');
   console.log('Rerender!');
 
@@ -13,7 +12,7 @@ function Button({ btnName, onClick }) {
 
   return (
     <button 
-      className='button accent'
+      className={className}
       onClick={onClick}
     >{btnName ? btnName : text}</button>
   );
