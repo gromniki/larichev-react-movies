@@ -1,6 +1,6 @@
 .button {
-  border-radius: 8px;
-  padding: 8px 30px;
+  border-radius: 12px;
+  padding: 18px 32px 19px;
   font-family: inherit;
   font-size: 16px;
   border: none;
@@ -17,5 +17,5 @@
 }
 
 .accent {
-  background-color: #312eb5;
+  background-color: #7B6EF6;
 }

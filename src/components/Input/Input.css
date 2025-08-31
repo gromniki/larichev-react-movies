@@ -1,0 +1,23 @@
+.fields {
+  position: relative;
+}
+
+.input {
+  padding: 17px 16px 18px;
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 12px;
+  border: none;
+}
+
+.icon-search {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  z-index: 1;
+  transform: translateY(-50%);
+}
+
+.icon-search + .input {
+  padding-left: 56px;
+}
